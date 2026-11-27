@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Autonomous%20Network%20Troubleshooting%20Agent&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Find%20the%20real%20fault.%20Ignore%20the%20false%20alarm.&descAlignY=58&descSize=18" alt="Header banner" width="100%"/>
 
 <a href="https://github.com/AbdulAzeemHashmi/Autonomous-Network-Troubleshooting-Agent">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2C9CDB&center=true&vCenter=true&width=760&lines=Now+Open+Source+and+Public+on+GitHub;7-Phase+AI+Agent+for+Network+Faults;Powered+by+Google+Gemini+API;85.0%25+Detection+%7C+87.4%25+RCA+F1+(credited);0.0%25+False+Positive+Rate+on+Healthy+Networks;120+Incidents+%7C+60+Ablations+%7C+Phase+4+Paper" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2C9CDB&center=true&vCenter=true&width=820&lines=All+6+Project+Phases+Are+Complete;Public+and+Open+Source+on+GitHub;7-Phase+AI+Agent+for+Network+Faults;85.0%25+Detection+%7C+87.4%25+RCA+F1+(credited);0.0%25+False+Positive+Rate+on+Healthy+Networks;120+Incidents+%7C+60+Ablations+%7C+Paper+%7C+Poster+%7C+Video" alt="Typing animation"/>
 </a>
 
 <br/>
@@ -14,6 +14,7 @@
 ![Pytest](https://img.shields.io/badge/Tests-32%20passing-success?style=for-the-badge&logo=pytest&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)
 ![Repo](https://img.shields.io/badge/Repository-Public-brightgreen?style=for-the-badge&logo=github)
+![YouTube](https://img.shields.io/badge/Phase%206-Video%20on%20YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 
 ![Detection Accuracy](https://img.shields.io/badge/Detection%20Accuracy-85.0%25-brightgreen?style=flat-square)
 ![RCA F1](https://img.shields.io/badge/RCA%20F1%20(credited)-87.4%25-brightgreen?style=flat-square)
@@ -35,10 +36,11 @@
 
 <br/>
 
-<a href="#7-quick-start"><img src="https://img.shields.io/badge/Get%20Started-Quick%20Start-2C9CDB?style=for-the-badge&logo=rocket&logoColor=white" alt="Get started"/></a>
-<a href="#8-key-benchmark-findings"><img src="https://img.shields.io/badge/See%20Results-Benchmarks-2da44e?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="See results"/></a>
-<a href="#9-contributing"><img src="https://img.shields.io/badge/Join%20In-Contribute-bf8700?style=for-the-badge&logo=github&logoColor=white" alt="Contribute"/></a>
-<a href="https://github.com/AbdulAzeemHashmi/Autonomous-Network-Troubleshooting-Agent/stargazers"><img src="https://img.shields.io/github/stars/AbdulAzeemHashmi/Autonomous-Network-Troubleshooting-Agent?style=for-the-badge&logo=github&label=Stars&color=yellow" alt="Live GitHub stars count"/></a>
+<a href="#7-phase-6-presentation-video"><img src="https://img.shields.io/badge/Watch-Project%20Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch the video"/></a>
+<a href="#6-phase-5-research-poster-and-standee"><img src="https://img.shields.io/badge/See-Poster%20and%20Standee-8250df?style=for-the-badge&logo=readthedocs&logoColor=white" alt="See poster"/></a>
+<a href="#9-quick-start"><img src="https://img.shields.io/badge/Get%20Started-Quick%20Start-2C9CDB?style=for-the-badge&logo=rocket&logoColor=white" alt="Get started"/></a>
+<a href="#10-key-benchmark-findings"><img src="https://img.shields.io/badge/See%20Results-Benchmarks-2da44e?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="See results"/></a>
+<a href="#11-contributing"><img src="https://img.shields.io/badge/Join%20In-Contribute-bf8700?style=for-the-badge&logo=github&logoColor=white" alt="Contribute"/></a>
 
 <br/><br/>
 
@@ -52,19 +54,20 @@
 
 | # | Section | # | Section |
 |---|---------|---|---------|
-| 1 | [Project Overview](#1-project-overview) | 8 | [Key Benchmark Findings](#8-key-benchmark-findings) |
-| 2 | [How the Agent Works](#2-how-the-agent-works) | 9 | [Contributing](#9-contributing) |
-| 3 | [Project Phases Recap](#3-project-phases-recap) | 10 | [Security and API Keys](#10-security-and-api-keys) |
-| 4 | [Technology Stack](#4-technology-stack) | 11 | [How to Cite](#11-how-to-cite) |
-| 5 | [Dataset and Topologies](#5-dataset-and-topologies) | 12 | [Team](#12-team) |
-| 6 | [Folder Structure](#6-folder-structure) | 13 | [License](#13-license) |
-| 7 | [Quick Start](#7-quick-start) | | |
+| 1 | [Project Overview](#1-project-overview) | 9 | [Quick Start](#9-quick-start) |
+| 2 | [How the Agent Works](#2-how-the-agent-works) | 10 | [Key Benchmark Findings](#10-key-benchmark-findings) |
+| 3 | [Project Phases Recap](#3-project-phases-recap) | 11 | [Contributing](#11-contributing) |
+| 4 | [Technology Stack](#4-technology-stack) | 12 | [Security and API Keys](#12-security-and-api-keys) |
+| 5 | [Phase 4: Research Paper](#5-phase-4-research-paper) | 13 | [How to Cite](#13-how-to-cite) |
+| 6 | [Phase 5: Research Poster and Standee](#6-phase-5-research-poster-and-standee) | 14 | [Team](#14-team) |
+| 7 | [Phase 6: Presentation Video](#7-phase-6-presentation-video) | 15 | [License](#15-license) |
+| 8 | [Dataset, Topologies and Folder Structure](#8-dataset-topologies-and-folder-structure) | | |
 
 ---
 
 ## 1. Project Overview
 
-> **Good news:** This repository is now **public**. Anyone can read the code, run the experiments, and build on this work.
+> **Good news:** This repository is **public**. Anyone can read the code, run the experiments, watch the project video, and build on this work.
 
 Modern computer networks are big, different from each other, and easy to break. When something fails, finding the root cause fast can save a lot of money.
 
@@ -85,7 +88,22 @@ This project builds a **7-Phase Autonomous Network Troubleshooting Agent** that:
 - Connects to Google Gemini models (Gemini 1.5 Flash, Gemini 2.0 Flash), which have generous free tier quotas.
 - Is tested against 5 baselines across 120 incidents (6 agents x 120 = 720 total runs) and 60 ablation runs.
 - Builds a publication quality PDF research report automatically.
-- Includes a full Phase 4 research paper in Springer Nature format with statistical analysis and reproducibility scripts.
+- Comes with a full research paper in Springer Nature format, an A3 poster, a standee, and a recorded video presentation.
+
+### Everything in one place
+
+<div align="center">
+
+| Deliverable | What it is | Open it |
+|:-----------:|------------|---------|
+| Code | The agent, 5 baselines, tests, and scripts | [`code/`](code/) |
+| Paper | Springer Nature format research paper | [Phase4_Research_Paper.pdf](Phase4_Research_Paper.pdf) |
+| Poster | A3 research poster | [phase5_researchposter.jpg](phase5_researchposter.jpg) |
+| Standee | 2.5 ft x 5 ft standee | [phase5_standee.jpg](phase5_standee.jpg) |
+| Slides | Slides used in the video | [Phase6_Presentation.pptx](Phase6_Presentation.pptx) |
+| Video | Group presentation with live demo | [Watch on YouTube](https://www.youtube.com/watch?v=1UhJ_Rt6W1o) |
+
+</div>
 
 ### Why this project is useful
 
@@ -121,6 +139,8 @@ flowchart TD
     style J fill:#bf8700,color:#fff,stroke:#bf8700
 ```
 
+> **Note:** The seven phases above are the **agent phases** (steps inside the agent). They are different from the six **project phases** (literature review, methodology, implementation, paper, poster, video) described in the next section.
+
 ### The seven fault families
 
 The agent knows seven main types of network faults.
@@ -135,9 +155,37 @@ The agent knows seven main types of network faults.
 | 6 | `hardware_transceiver` | High CRC error rate, low optical Rx power. |
 | 7 | `dns_failure` | Name resolution failure, DNS query timeout. |
 
+### Two incidents, two outcomes
+
+| Healthy network, false ticket | Real fault, correct ticket |
+|-------------------------------|----------------------------|
+| 1. Ticket says a device is down. | 1. Ticket points to the right device. |
+| 2. Ping is clean and interfaces are up. | 2. Interface shows `NO-CARRIER`. |
+| 3. Scan finds no evidence. | 3. Counter probe cannot refute link failure. |
+| 4. Abstain gate fires. | 4. Confidence rises from 0.70 to 0.95. |
+| **Result: No fault found.** | **Result: Link failure with high confidence.** |
+
 ---
 
 ## 3. Project Phases Recap
+
+The project has six phases. All six are now complete.
+
+```mermaid
+flowchart LR
+    P1["Phase 1<br/>Literature<br/>Review"] --> P2["Phase 2<br/>Methodology"]
+    P2 --> P3["Phase 3<br/>Implementation"]
+    P3 --> P4["Phase 4<br/>Research<br/>Paper"]
+    P4 --> P5["Phase 5<br/>Poster and<br/>Standee"]
+    P5 --> P6(["Phase 6<br/>Video<br/>Presentation"])
+
+    style P1 fill:#1f6feb,color:#fff,stroke:#1f6feb
+    style P2 fill:#1f6feb,color:#fff,stroke:#1f6feb
+    style P3 fill:#1f6feb,color:#fff,stroke:#1f6feb
+    style P4 fill:#1f6feb,color:#fff,stroke:#1f6feb
+    style P5 fill:#8250df,color:#fff,stroke:#8250df
+    style P6 fill:#2da44e,color:#fff,stroke:#2da44e
+```
 
 <details>
 <summary><b>Click to open: Phase 1, Literature Review</b></summary>
@@ -174,17 +222,41 @@ The agent knows seven main types of network faults.
 
 </details>
 
-<details open>
-<summary><b>Click to open: Phase 4, Research Paper Writing and Publication (Final Phase)</b></summary>
+<details>
+<summary><b>Click to open: Phase 4, Research Paper Writing and Final Submission</b></summary>
 
 <br/>
 
-- Authored a complete, self-contained publication research paper formatted in the Springer Nature `sn-jnl` template (two column layout, `sn-basic` citation style).
+- Authored a complete, self-contained research paper in the Springer Nature `sn-jnl` template (two column layout, `sn-basic` citation style).
 - Resolved device name parsing collisions using whole token regex word boundary matching, lifting fault recall to 80.0% (72/90) and detection accuracy to 85.0% (102/120).
 - Performed rigorous statistical analysis: 5,000 bootstrap resamples for 95% confidence intervals and exact two sided McNemar tests on discordant incident pairs.
 - Conducted a ground truth leakage audit (zero discrepancy when healthy flags are hidden).
 - Harmonized root cause evaluation labels (`"healthy"` vs `"none"`), measuring both raw logged F1 (0.691) and credited abstention F1 (0.874).
 - Packaged the complete LaTeX source, reproducibility scripts, vector figures, and compiled PDF (`Phase4_Research_Paper.pdf`).
+
+</details>
+
+<details>
+<summary><b>Click to open: Phase 5, Research Poster and Standee Design</b></summary>
+
+<br/>
+
+- Turned the full research paper into two visual products: an **A3 research poster** and a **2.5 ft x 5 ft standee**.
+- Both tell the same story as the paper: the problem, the gap, the method, the evidence, and the conclusion.
+- Both use the same template, colour scheme, typography, and visual identity, so they look like one set.
+- Files: `phase5_researchposter.jpg` and `phase5_standee.jpg` in the root folder.
+
+</details>
+
+<details open>
+<summary><b>Click to open: Phase 6, Presentation Video (Final Phase)</b></summary>
+
+<br/>
+
+- Recorded a screen recording with voice over narration. Both team members speak.
+- Covers the problem, objectives, method, implementation, results, key findings, and conclusion.
+- Includes a live demo of the code, the experiments, and the result files.
+- Slides are in `Phase6_Presentation.pptx` (18 slides). The video is on YouTube: [https://www.youtube.com/watch?v=1UhJ_Rt6W1o](https://www.youtube.com/watch?v=1UhJ_Rt6W1o)
 
 </details>
 
@@ -206,12 +278,171 @@ The agent knows seven main types of network faults.
 | Data analysis | ![Pandas](https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white) ![SciPy](https://img.shields.io/badge/-SciPy-8CAAE6?logo=scipy&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/-Scikit--Learn-F7931E?logo=scikitlearn&logoColor=white) | Statistical tests, confidence intervals, F1 scores |
 | Plotting | ![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c) | 9 publication figures at 300 DPI |
 | PDF export | ReportLab | Academic report compiler (Phase 3 report) |
-| Research paper | LaTeX (Springer Nature sn-jnl) | Phase 4 publication paper with BibTeX references |
+| Research paper | LaTeX (Springer Nature sn-jnl) | Phase 4 paper with BibTeX references |
+| Poster and standee | ![Design](https://img.shields.io/badge/-Visual%20Design-8250df) | Phase 5 A3 poster and 2.5 ft x 5 ft standee |
+| Video slides | ![PowerPoint](https://img.shields.io/badge/-PowerPoint-B7472A?logo=microsoftpowerpoint&logoColor=white) | Phase 6 deck, recorded with voice over |
+| Video hosting | ![YouTube](https://img.shields.io/badge/-YouTube-FF0000?logo=youtube&logoColor=white) | Phase 6 public video link |
 | Testing | ![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?logo=pytest&logoColor=white) | 32 automated unit tests |
 
 ---
 
-## 5. Dataset and Topologies
+## 5. Phase 4: Research Paper
+
+The full paper is written in the Springer Nature journal format and includes the statistics, the figures, and the reproducibility scripts.
+
+| Item | Where to find it |
+|------|------------------|
+| Compiled paper (PDF) | [Phase4_Research_Paper.pdf](Phase4_Research_Paper.pdf) |
+| LaTeX source | [`Phase4_Paper_LaTeX_Source/`](Phase4_Paper_LaTeX_Source/) |
+| Stats and leakage scripts | `Phase4_Paper_LaTeX_Source/phase4_paper_source/analysis/` |
+
+---
+
+## 6. Phase 5: Research Poster and Standee
+
+The poster and the standee turn the paper into a quick visual story. A visitor can understand the research in a few minutes without a presenter. Both designs share the same template, colours, fonts, and look.
+
+### What each design covers
+
+| Section | What the visitor learns |
+|---------|-------------------------|
+| Problem and gap | Agents raise false alarms on healthy networks, and public benchmarks hide this. |
+| 7-phase architecture | Ticket validation, layered scan, routing, falsification, abstain gate, root cause, guarded fix. |
+| Key numbers | 0 of 30 false alarms, fault recall, macro-F1, and balanced accuracy. |
+| Charts | Benchmark comparison and ablation results. |
+| Failure analysis and conclusion | Why some faults were missed, and what comes next. |
+
+### A3 Research Poster
+
+<div align="center">
+
+<img src="phase5_researchposter.jpg" alt="A3 research poster for the Autonomous Network Troubleshooting Agent" width="620"/>
+
+<br/>
+
+*File: [phase5_researchposter.jpg](phase5_researchposter.jpg)*
+
+</div>
+
+### 2.5 ft x 5 ft Standee
+
+<div align="center">
+
+<img src="phase5_standee.jpg" alt="Standee for the Autonomous Network Troubleshooting Agent" width="340"/>
+
+<br/>
+
+*File: [phase5_standee.jpg](phase5_standee.jpg)*
+
+</div>
+
+> **About the numbers:** The poster and standee show the first full benchmark run: **0 of 30 false alarms, 63.3% fault recall, 0.758 macro-F1, and 81.7% balanced accuracy**. After that run, the Phase 4 name parsing fix raised the numbers to the final results in [Key Benchmark Findings](#10-key-benchmark-findings). The zero false alarm result is the same in both runs.
+
+---
+
+## 7. Phase 6: Presentation Video
+
+Watch the full group presentation, with narration and a live demo, on YouTube.
+
+<div align="center">
+
+<a href="https://www.youtube.com/watch?v=1UhJ_Rt6W1o">
+  <img src="https://img.youtube.com/vi/1UhJ_Rt6W1o/maxresdefault.jpg" alt="Click to watch the Phase 6 project video on YouTube" width="640"/>
+</a>
+
+<br/><br/>
+
+<a href="https://www.youtube.com/watch?v=1UhJ_Rt6W1o">
+  <img src="https://img.shields.io/badge/Watch%20on%20YouTube-Phase%206%20Video-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch on YouTube"/>
+</a>
+<a href="Phase6_Presentation.pptx">
+  <img src="https://img.shields.io/badge/Download-Slides%20(PPTX)-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Download slides"/>
+</a>
+
+</div>
+
+### Who speaks on what
+
+Both group members take part, as the phase rules require.
+
+```mermaid
+flowchart LR
+    S(["Start"]) --> A["Abdul Azeem<br/>Problem, gap, related work,<br/>7-phase method, setup"]
+    A --> T["Taha Amjad<br/>Live demo, results, ablation,<br/>failures, conclusion"]
+    T --> E(["End"])
+
+    style S fill:#1f6feb,color:#fff,stroke:#1f6feb
+    style A fill:#2c5364,color:#fff,stroke:#2c5364
+    style T fill:#bf8700,color:#fff,stroke:#bf8700
+    style E fill:#2da44e,color:#fff,stroke:#2da44e
+```
+
+| Part | Slides | Presenter | Topic |
+|:----:|:------:|-----------|-------|
+| 1 | 1 to 5 | Abdul Azeem | Title, agenda, why troubleshooting is hard, research gap and objectives, related work |
+| 2 | 6 to 8 | Abdul Azeem | The 7-phase agent, two example incidents, experimental setup |
+| 3 | 9 | Taha Amjad | Live demo: clone, run, results, figures, unit tests |
+| 4 | 10 to 13 | Taha Amjad | False alarm results, root cause quality, honest reading of numbers, held out scenarios |
+| 5 | 14 to 15 | Taha Amjad | Ablation study and failure analysis |
+| 6 | 16 to 18 | Taha Amjad | Did we close the gap, conclusion, future work, thank you |
+
+### What the video shows in the demo
+
+| Step | What happens on screen |
+|:----:|------------------------|
+| 1 | Clone the public repository from GitHub. |
+| 2 | Run `python run_all.py --config configs/experiment_config.yaml`. |
+| 3 | Open the `results/` folder and read the per incident logs. |
+| 4 | Show the figures built from the logs. |
+| 5 | Run `pytest tests/ -v` and see all 32 tests pass. |
+
+### Slide by slide summary
+
+<details>
+<summary><b>Click to open: the 18 slides</b></summary>
+
+<br/>
+
+| # | Slide | Main message |
+|:-:|-------|--------------|
+| 1 | Title | An agent that can say: no fault found. |
+| 2 | What we will cover | Six topics, split between two presenters. |
+| 3 | Why troubleshooting is hard | Agents always find a fault, results are hard to repeat, metrics are incomplete. |
+| 4 | Research gap and objectives | Three sub gaps: healthy controls, complete metrics, held out testing. |
+| 5 | What exists today | Production agents, structured diagnosis, benchmarks, failure studies. None combine abstention with healthy controls. |
+| 6 | Our 7 phase agent | Seven steps with two outcomes: a diagnosis, or no fault found. |
+| 7 | Two incidents, two outcomes | One healthy network, one real link failure. |
+| 8 | Experimental setup | 120 incidents, 15 scenarios, 5 baselines, 5 held out scenarios. |
+| 9 | Live demo | Run the pipeline and the tests. |
+| 10 | Result 1 | 0 of 30 false alarms on healthy controls. |
+| 11 | Result 2 | Root cause macro-F1 of 0.758 with abstention credited. |
+| 12 | What the numbers really say | A clear win on false alarms, not proven on faulty incidents alone, a small extra cost. |
+| 13 | Held out scenarios | Both agents drop on unseen scenarios. |
+| 14 | Ablation | Abstain gate, falsification, and skill library all matter. |
+| 15 | Failure analysis | 18 misdirected tickets and 15 name collisions explain all 33 misses. |
+| 16 | Did we close the gap | Partly, with clear limits. |
+| 17 | Conclusion and future work | Fix the parser, widen the scan, test LLM backbones, evaluate remediation. |
+| 18 | Thank you | Code and logs are public. |
+
+</details>
+
+### Key points from the video
+
+| Point | Result |
+|-------|--------|
+| **Clear win** | Zero false alarms on all 30 healthy controls. Exact McNemar p is below 0.001. |
+| **Not proven** | On faulty incidents alone, the gain over the SADE style baseline is not significant (p = 0.27). |
+| **Small cost** | More probes mean more turns (8.69 against 6.00). |
+| **Honest scope** | Simulator results only, so they cannot be compared with published emulator numbers. |
+| **Failure cause** | 18 misdirected tickets and 15 name collisions explain all 33 missed faults in the first run. |
+
+> **Why the video and the final numbers differ:** The video was recorded on the first full run (63.3% recall, 0.758 macro-F1). In the video, the team projected that fixing the name parser could lift recall to about 80%. The Phase 4 fix delivered that, giving the final results below (80.0% recall, 0.874 macro-F1 with abstention credited).
+
+---
+
+## 8. Dataset, Topologies and Folder Structure
+
+### Dataset and topologies
 
 The evaluation uses network topologies from three sources: NIKA, Fault-Bench, and the course benchmark.
 
@@ -233,15 +464,18 @@ The evaluation uses network topologies from three sources: NIKA, Fault-Bench, an
 | `abilene_backbone` | Course Benchmark | Internet2 Abilene backbone | 11 |
 | `netman_aiops` | Course Benchmark | Enterprise multi-tier (NetManAIOps) | 16 |
 
----
+The data has 90 faulty and 30 healthy incidents. 18 of the faulty tickets name the wrong device. The split is by whole scenario: 10 scenarios for development and 5 held out.
 
-## 6. Folder Structure
+### Folder structure
 
 ```text
 Autonomous-Network-Troubleshooting-Agent/
 ├── Phase1_Literature_Review_Report.pdf   # Phase 1 submission report
 ├── Phase_2_Deliverables.pdf              # Phase 2 methodology report
 ├── Phase4_Research_Paper.pdf             # Phase 4 compiled research paper (PDF)
+├── phase5_researchposter.jpg             # Phase 5: A3 research poster
+├── phase5_standee.jpg                    # Phase 5: 2.5 ft x 5 ft standee
+├── Phase6_Presentation.pptx              # Phase 6: slides used in the video
 ├── LICENSE                               # MIT License
 ├── README.md                             # Project documentation and guide
 ├── requirements.txt                      # Python dependencies
@@ -369,7 +603,7 @@ Autonomous-Network-Troubleshooting-Agent/
 
 ---
 
-## 7. Quick Start
+## 9. Quick Start
 
 > **Tip:** Run all commands from the root folder of the repository.
 
@@ -430,7 +664,7 @@ Or pass your API key on the command line:
 python run_all.py --use_live_llm --gemini_api_key "YOUR_GEMINI_KEY"
 ```
 
-> **Security note:** The repository is public. Never commit your real API key to GitHub. See [Security and API Keys](#10-security-and-api-keys).
+> **Security note:** The repository is public. Never commit your real API key to GitHub. See [Security and API Keys](#12-security-and-api-keys).
 
 ### Step 6: Run unit tests
 
@@ -463,18 +697,22 @@ python export_pdf.py
 
 The PDF is saved to `docs/Phase3_Report.pdf`.
 
-### Read the papers without running any code
+### Read, view, or watch without running any code
 
-| Document | File |
-|----------|------|
+| Document | File or link |
+|----------|--------------|
 | Phase 1 literature review | [Phase1_Literature_Review_Report.pdf](Phase1_Literature_Review_Report.pdf) |
 | Phase 2 methodology | [Phase_2_Deliverables.pdf](Phase_2_Deliverables.pdf) |
 | Phase 3 evaluation report | [docs/Phase3_Report.pdf](docs/Phase3_Report.pdf) |
 | Phase 4 research paper | [Phase4_Research_Paper.pdf](Phase4_Research_Paper.pdf) |
+| Phase 5 research poster | [phase5_researchposter.jpg](phase5_researchposter.jpg) |
+| Phase 5 standee | [phase5_standee.jpg](phase5_standee.jpg) |
+| Phase 6 slides | [Phase6_Presentation.pptx](Phase6_Presentation.pptx) |
+| Phase 6 video | [YouTube](https://www.youtube.com/watch?v=1UhJ_Rt6W1o) |
 
 ---
 
-## 8. Key Benchmark Findings
+## 10. Key Benchmark Findings
 
 <div align="center">
 
@@ -511,7 +749,18 @@ xychart-beta
     bar [0, 0, 100, 100, 100, 100]
 ```
 
-### 2. Research gaps addressed
+### 2. How the results changed from Phase 5 and 6 to the final run
+
+The poster, standee, and video were made from the first full run. The Phase 4 paper uses the final run after the name parsing fix.
+
+| Metric | First run (poster, standee, video) | Final run (paper and this README) |
+|--------|:----------------------------------:|:---------------------------------:|
+| False alarms on healthy networks | 0 of 30 | 0 of 30 |
+| Fault recall | 63.3% (57 of 90) | 80.0% (72 of 90) |
+| RCA macro-F1 (abstention credited) | 0.758 | 0.874 |
+| Missed faults caused by name collisions | 15 | Fixed with word boundary matching |
+
+### 3. Research gaps addressed
 
 | Gap | Result |
 |-----|--------|
@@ -519,7 +768,9 @@ xychart-beta
 | **Sub-Gap B: Cost and tokens** | The agent used **1,905 input tokens ($0.000296 per session)** on average. That is drastically cheaper than unconstrained agents (up to $1.44 in SADE). |
 | **Sub-Gap C: Transferability** | The agent achieved **held-out F1 = 1.0** on unseen topologies (dev F1 = 0.667), showing strong transfer to new network environments. |
 
-### 3. Component ablations
+> **Honest scope (from the video):** All results come from a simulator, not a live network. Gaps A and C are only partly closed, and held out performance drops in the first run. Remediation is a plan only and was not evaluated. Please read the paper and the video for the full list of limits.
+
+### 4. Component ablations
 
 | Component removed | Detection Acc | RCA F1 (credited) | False Positive Rate | Effect observed |
 |-------------------|:-------------:|:-----------------:|:-------------------:|-----------------|
@@ -531,9 +782,9 @@ xychart-beta
 
 ---
 
-## 9. Contributing
+## 11. Contributing
 
-Now that the repository is public, contributions are welcome. You can fix a bug, improve the docs, add a new topology, or test a new baseline.
+Contributions are welcome. You can fix a bug, improve the docs, add a new topology, or test a new baseline. A good first task is the future work from the video: recover from misdirected tickets with a wider scan.
 
 ### How to contribute
 
@@ -587,7 +838,7 @@ Open an issue on the [Issues page](https://github.com/AbdulAzeemHashmi/Autonomou
 
 ---
 
-## 10. Security and API Keys
+## 12. Security and API Keys
 
 <div align="center">
 
@@ -609,7 +860,7 @@ The Gemini client in `code/agent/llm_client.py` has no hardcoded key, so it is s
 
 ---
 
-## 11. How to Cite
+## 13. How to Cite
 
 If this project helps your study or research, please give it a star on GitHub and cite it.
 
@@ -619,7 +870,7 @@ If this project helps your study or research, please give it a star on GitHub an
   author       = {Abdul Azeem and Taha Amjad},
   year         = {2026},
   howpublished = {\url{https://github.com/AbdulAzeemHashmi/Autonomous-Network-Troubleshooting-Agent}},
-  note         = {FAST-NUCES, Computer Networks (CS-3001)}
+  note         = {FAST-NUCES, Computer Networks (CS-3001). Video: https://www.youtube.com/watch?v=1UhJ_Rt6W1o}
 }
 ```
 
@@ -633,7 +884,7 @@ If this project helps your study or research, please give it a star on GitHub an
 
 ---
 
-## 12. Team
+## 14. Team
 
 <div align="center">
 
@@ -684,7 +935,7 @@ If this project helps your study or research, please give it a star on GitHub an
 
 ---
 
-## 13. License
+## 15. License
 
 This project is licensed under the **MIT License**. You are free to use, copy, change, and share the code. Please keep the license notice and give credit to the authors. See the [LICENSE](LICENSE) file for details.
 
